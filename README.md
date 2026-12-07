@@ -39,19 +39,19 @@ These systems run for a client, so their code stays private — I'm happy to wal
 ## Tools
 
 **AI**  
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white) ![OpenAI APIs](https://img.shields.io/badge/OpenAI%20APIs-412991?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-555555?style=for-the-badge) ![Tool calling](https://img.shields.io/badge/Tool%20calling-555555?style=for-the-badge) ![Multi-agent](https://img.shields.io/badge/Multi--agent-555555?style=for-the-badge) ![Whisper](https://img.shields.io/badge/Whisper-555555?style=for-the-badge)
+![Claude](assets/badges/claude.svg) ![OpenAI APIs](assets/badges/openai-apis.svg) ![RAG](assets/badges/rag.svg) ![Tool calling](assets/badges/tool-calling.svg) ![Multi-agent](assets/badges/multi-agent.svg) ![Whisper](assets/badges/whisper.svg)
 
 **Automation**  
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![Make](https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white) ![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white) ![Webhooks](https://img.shields.io/badge/Webhooks-555555?style=for-the-badge)
+![n8n](assets/badges/n8n.svg) ![Make](assets/badges/make.svg) ![Zapier](assets/badges/zapier.svg) ![Webhooks](assets/badges/webhooks.svg)
 
 **Data & CRM**  
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)
+![Supabase](assets/badges/supabase.svg) ![PostgreSQL](assets/badges/postgresql.svg) ![HubSpot](assets/badges/hubspot.svg)
 
 **Code**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-555555?style=for-the-badge) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](assets/badges/python.svg) ![TypeScript](assets/badges/typescript.svg) ![JavaScript](assets/badges/javascript.svg) ![SQL](assets/badges/sql.svg) ![Node.js](assets/badges/node-js.svg)
 
 **Web & cloud**  
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-555555?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) ![GA4](https://img.shields.io/badge/GA4-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
+![Astro](assets/badges/astro.svg) ![Playwright](assets/badges/playwright.svg) ![Git](assets/badges/git.svg) ![Google Cloud](assets/badges/google-cloud.svg) ![GA4](assets/badges/ga4.svg)
 
 ## Contact
 
