@@ -38,9 +38,20 @@ These systems run for a client, so their code stays private — I'm happy to wal
 
 ## Tools
 
-Claude · OpenAI APIs · n8n · Make · Zapier · Supabase · PostgreSQL · HubSpot · Python · TypeScript · JavaScript ·
-SQL · Node.js · REST APIs · webhooks · OAuth · RAG · tool calling · multi-agent · Whisper · Astro · Playwright · Git ·
-Google Cloud · GA4
+**AI**  
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white) ![OpenAI APIs](https://img.shields.io/badge/OpenAI%20APIs-412991?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-555555?style=for-the-badge) ![Tool calling](https://img.shields.io/badge/Tool%20calling-555555?style=for-the-badge) ![Multi-agent](https://img.shields.io/badge/Multi--agent-555555?style=for-the-badge) ![Whisper](https://img.shields.io/badge/Whisper-555555?style=for-the-badge)
+
+**Automation**  
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![Make](https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white) ![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white) ![Webhooks](https://img.shields.io/badge/Webhooks-555555?style=for-the-badge)
+
+**Data & CRM**  
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white)
+
+**Code**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-555555?style=for-the-badge) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+**Web & cloud**  
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-555555?style=for-the-badge) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) ![GA4](https://img.shields.io/badge/GA4-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
 
 ## Contact
 
