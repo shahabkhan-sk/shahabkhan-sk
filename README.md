@@ -26,6 +26,8 @@ Mexico, remotely — and turned most of that work into systems.
   alerts, owner statements, HOA notices, and contracts and invoices across 10 templates, with monitoring, retries and
   alerts on any failed run.
 
+**How they work, with diagrams:** [AI operations for a real estate brokerage — a case study](https://github.com/shahabkhan-sk/ai-operations-case-study)
+
 These systems run for a client, so their code stays private — I'm happy to walk through any of them on a call.
 
 ## How I work
