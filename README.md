@@ -39,19 +39,22 @@ These systems run for a client, so their code stays private — I'm happy to wal
 ## Tools
 
 **AI**  
-![Claude](assets/badges/claude.svg) ![OpenAI APIs](assets/badges/openai-apis.svg) ![RAG](assets/badges/rag.svg) ![Tool calling](assets/badges/tool-calling.svg) ![Multi-agent](assets/badges/multi-agent.svg) ![Whisper](assets/badges/whisper.svg)
+<img src="assets/icons/claude.svg" width="48" height="48" alt="Claude" title="Claude"> <img src="assets/icons/openai.svg" width="48" height="48" alt="OpenAI APIs" title="OpenAI APIs">  
+<img src="assets/badges/rag.svg" alt="RAG" title="RAG"> <img src="assets/badges/tool-calling.svg" alt="Tool calling" title="Tool calling"> <img src="assets/badges/multi-agent.svg" alt="Multi-agent" title="Multi-agent"> <img src="assets/badges/whisper.svg" alt="Whisper" title="Whisper">
 
 **Automation**  
-![n8n](assets/badges/n8n.svg) ![Make](assets/badges/make.svg) ![Zapier](assets/badges/zapier.svg) ![Webhooks](assets/badges/webhooks.svg)
+<img src="assets/icons/n8n.svg" width="48" height="48" alt="n8n" title="n8n"> <img src="assets/icons/make.svg" width="48" height="48" alt="Make" title="Make"> <img src="assets/icons/zapier.svg" width="48" height="48" alt="Zapier" title="Zapier">  
+<img src="assets/badges/webhooks.svg" alt="Webhooks" title="Webhooks">
 
 **Data & CRM**  
-![Supabase](assets/badges/supabase.svg) ![PostgreSQL](assets/badges/postgresql.svg) ![HubSpot](assets/badges/hubspot.svg)
+<img src="assets/icons/supabase.svg" width="48" height="48" alt="Supabase" title="Supabase"> <img src="assets/icons/postgresql.svg" width="48" height="48" alt="PostgreSQL" title="PostgreSQL"> <img src="assets/icons/hubspot.svg" width="48" height="48" alt="HubSpot" title="HubSpot">
 
 **Code**  
-![Python](assets/badges/python.svg) ![TypeScript](assets/badges/typescript.svg) ![JavaScript](assets/badges/javascript.svg) ![SQL](assets/badges/sql.svg) ![Node.js](assets/badges/node-js.svg)
+<img src="assets/icons/python.svg" width="48" height="48" alt="Python" title="Python"> <img src="assets/icons/typescript.svg" width="48" height="48" alt="TypeScript" title="TypeScript"> <img src="assets/icons/javascript.svg" width="48" height="48" alt="JavaScript" title="JavaScript"> <img src="assets/icons/nodejs.svg" width="48" height="48" alt="Node.js" title="Node.js">  
+<img src="assets/badges/sql.svg" alt="SQL" title="SQL">
 
 **Web & cloud**  
-![Astro](assets/badges/astro.svg) ![Playwright](assets/badges/playwright.svg) ![Git](assets/badges/git.svg) ![Google Cloud](assets/badges/google-cloud.svg) ![GA4](assets/badges/ga4.svg)
+<img src="assets/icons/astro.svg" width="48" height="48" alt="Astro" title="Astro"> <img src="assets/icons/playwright.svg" width="48" height="48" alt="Playwright" title="Playwright"> <img src="assets/icons/git.svg" width="48" height="48" alt="Git" title="Git"> <img src="assets/icons/googlecloud.svg" width="48" height="48" alt="Google Cloud" title="Google Cloud"> <img src="assets/icons/ga4.svg" width="48" height="48" alt="GA4" title="GA4">
 
 ## Contact
 
